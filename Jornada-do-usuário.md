@@ -1,0 +1,2 @@
+- [Card Trello](https://trello.com/c/3xULemHq/335-jornada-do-usu%C3%A1rio)
+![jornada](https://trello-attachments.s3.amazonaws.com/56c67a84c477c161e1d095a0/5a1425275f2bb363986a9eef/717f301bc464aa6c04a2f9376d294369/0001.jpg)
