@@ -1,4 +1,4 @@
-Users Model
+User Model
 ```js
 {
  _id: afds5fd4sa6
@@ -6,6 +6,7 @@ Users Model
   name: String,
   companies: [Company],
   cousers: [_id],
+  tests: [_id]
  }
 }
 ```
@@ -42,6 +43,47 @@ Couse Model
   admins: [Object],
   createdAt: new Date(),
   students: [Object],
-  \
+  info: {Object}
+}
+```
+
+Tests Model
+```
+{
+  _id:  ytta678fdsyua,
+  users: [Object],
+  course: _id,
+  cratedBy: Object,
+  tags: [Object],
+  pages: [[{content}]],
+  timeout: String,
+  timeoutType: string
+}
+```
+
+Post Model
+```
+{
+  _id: rew90ujfdsw,
+  name: String,
+  tag: Object,
+  type: String,
+  data: [],
+  createdBy: Object,
+  comments: [_id]
+}
+```
+
+Question Model
+```
+{
+  _id: rew90ujfdsw,
+  name: String,
+  tag: Object,
+  type: String,
+  data: [],
+  answer: ?,
+  createdBy: Object,
+  criteria: {timeRange: [{initial, final, score}], done: bool, moves: Number, correct: bool, level: Object, classification: Object, weight: [Object]}
 }
 ```
