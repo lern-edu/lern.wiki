@@ -1,0 +1,47 @@
+Users Model
+```js
+{
+ _id: afds5fd4sa6
+ profile: {
+  name: String,
+  companies: [Company],
+  cousers: [_id],
+ }
+}
+```
+
+Company Model
+```js
+{
+  _id: dsa5d4sa6d4,
+  admins: [_id],
+  name: String,
+  plan: Object,
+  users: [_id],
+  tags: [_id]
+}
+```
+
+Tag Model
+```js
+{
+ _id: sadsa65f4s6af,
+ name: String,
+ parents: [_id],
+ childrens: [_id],
+}
+```
+
+Couse Model
+```js
+{
+  _id: dfsa45f456fd,
+  name: String,
+  company: _id,
+  createdBy: Object,
+  admins: [Object],
+  createdAt: new Date(),
+  students: [Object],
+  \
+}
+```
