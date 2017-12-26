@@ -57,7 +57,8 @@ Tests Model
   tags: [Object],
   pages: [[{content}]],
   timeout: String,
-  timeoutType: string
+  timeoutType: string,
+  correctionType: string,
 }
 ```
 
@@ -71,6 +72,20 @@ Post Model
   data: [],
   createdBy: Object,
   comments: [_id]
+}
+```
+
+Correction Model
+```
+{
+  _id: rew90ujfdsw,
+  attempt: Object,
+  corrector: Object,
+  corrected: _id
+  evaluation Object,
+  comments: String,
+  finalGrade: Number,
+  feedback: bool
 }
 ```
 
