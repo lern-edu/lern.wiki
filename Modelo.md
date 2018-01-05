@@ -18,7 +18,7 @@
   }
 }
 ```
-## Methods
+## Helpers
 - getRole
 - getRoles
 - getEmail
@@ -32,16 +32,19 @@
 - beforeSave - *Set full name*
 
 # Company Model
+## Model
 ```js
 {
-  _id: dsa5d4sa6d4,
-  admins: [_id],
+  _id: String,
+  admins: [String],
   name: String,
   plan: Object,
-  users: [_id],
-  tags: [_id]
+  users: [String],
+  tags: [String]
 }
 ```
+## Hooks
+- afterSave - *Update company on user and course model*
 
 Tag Model
 ```js
