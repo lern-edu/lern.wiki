@@ -1,17 +1,37 @@
-User Model
+# User
+## Model
 ```js
 {
- _id: afds5fd4sa6
- profile: {
-  name: String,
-  companies: [Company],
-  cousers: [_id],
-  tests: [_id]
- }
+  _id: String
+  roles: [String],
+  emails: [Object],
+  services: [Object],
+  profile: {
+    name: String,
+    firstName: String,
+    lastName: String,
+    gender: String,
+    role: String,
+    companies: [Object],
+    cousers: [String],
+    tests: [String],
+  }
 }
 ```
+## Methods
+- getRole
+- getRoles
+- getEmail
+- getSocialEmail
+- getSettingsRoute
+- getHomeRoute
+- getSetupRoute
+- getFullName
 
-Company Model
+## Hooks
+- beforeSave - *Set full name*
+
+# Company Model
 ```js
 {
   _id: dsa5d4sa6d4,
