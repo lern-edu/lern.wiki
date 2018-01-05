@@ -36,11 +36,11 @@
 ```js
 {
   _id: String,
-  admins: [String],
+  admins: [String], \\ Reference for _id
   name: String,
-  plan: Object,
-  users: [String],
-  tags: [String]
+  plan: Object, \\ Optional for now
+  users: [String], \\ Optional
+  tags: [String] \\ Reference for _id
 }
 ```
 ## Hooks
