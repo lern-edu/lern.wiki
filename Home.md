@@ -5,3 +5,5 @@ Welcome to the lern wiki!
 ## [Modelo](https://github.com/lern-edu/lern/wiki/Modelo)
 
 ## [Jornada do usuário](https://github.com/lern-edu/lern/wiki/Jornada-do-usu%C3%A1rio)
+
+## [FAQ](https://github.com/lern-edu/lern/wiki/FAQ)
