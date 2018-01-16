@@ -46,8 +46,8 @@
 ## Hooks
 - afterSave - *Update company on user and course model*
 
-## Tag Model
-### Model
+# Tag Model
+## Model
 ```js
 {
  _id: String,
@@ -57,8 +57,8 @@
 }
 ```
 
-## Couse Model
-### Model
+# Couse Model
+## Model
 ```js
 {
   _id: String,
@@ -87,8 +87,8 @@ Tests Model
 }
 ```
 
-## Post Model
-### Model
+# Post Model
+## Model
 ```
 {
   _id: String,
