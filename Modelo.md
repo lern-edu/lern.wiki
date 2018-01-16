@@ -57,17 +57,18 @@
 }
 ```
 
-Couse Model
+## Couse Model
+### Model
 ```js
 {
-  _id: dfsa45f456fd,
+  _id: String,
   name: String,
-  company: _id,
-  createdBy: Object,
+  company: String,
+  author: Object,
   admins: [Object],
   createdAt: new Date(),
   students: [Object],
-  info: {Object}
+  info: Object,
 }
 ```
 
