@@ -46,7 +46,8 @@
 ## Hooks
 - afterSave - *Update company on user and course model*
 
-Tag Model
+## Tag Model
+### Model
 ```js
 {
  _id: String,
