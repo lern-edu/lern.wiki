@@ -87,16 +87,17 @@ Tests Model
 }
 ```
 
-Post Model
+## Post Model
+### Model
 ```
 {
-  _id: rew90ujfdsw,
+  _id: String,
   name: String,
   tag: Object,
   type: String,
-  data: [],
+  data: [Object],
   createdBy: Object,
-  comments: [_id]
+  comments: [Object]
 }
 ```
 
