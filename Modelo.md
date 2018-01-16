@@ -49,10 +49,10 @@
 Tag Model
 ```js
 {
- _id: sadsa65f4s6af,
+ _id: String,
  name: String,
- parents: [_id],
- childrens: [_id],
+ parents: [String], \\ Optional
+ childrens: [String], \\ Optional
 }
 ```
 
