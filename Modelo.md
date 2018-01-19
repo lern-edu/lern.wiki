@@ -93,9 +93,9 @@ Tests Model
 {
   _id: String,
   name: String,
-  tag: Object,
+  tags: [Object],
   type: String,
-  data: [Object],
+  content: [Object],
   createdBy: Object,
   comments: [Object]
 }
