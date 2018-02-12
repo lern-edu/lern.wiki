@@ -74,7 +74,7 @@
 
 # Tests Model
 ## Model
-```
+```js
 const Test = Class.create({
   name: 'Test',
   collection: Tests,
