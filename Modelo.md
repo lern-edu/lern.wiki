@@ -72,19 +72,68 @@
 }
 ```
 
-Tests Model
+# Tests Model
+## Model
 ```
-{
-  _id:  ytta678fdsyua,
-  users: [Object],
-  course: _id,
-  cratedBy: Object,
-  tags: [Object],
-  pages: [[{content}]],
-  timeout: String,
-  timeoutType: string,
-  correctionType: string,
-}
+const Test = Class.create({
+  name: 'Test',
+  collection: Tests,
+  fields: {
+    name: String,
+    students: {
+      type: [String],
+      validators: [{ type: 'References' }],
+      optional: true,
+    },
+    tags: [Object],
+    pages: {
+      type: [{
+        content: {
+          type: [Object],
+          validators: [{ type: 'minLength', param: 1 }],
+        },
+      }],
+      validators: [{ type: 'minLength', param: 1 }],
+    },
+    time: {
+      type: {
+        type: String,
+      },
+      timeout: {
+        type: Number,
+        optional: true,
+      },
+      range: {
+        type: [Object],
+        optional: true,
+      },
+    },
+    resolution: String,
+    help: {
+      type: [Content],
+      optional: true,
+    },
+    availableAt: {
+      type: {
+        start: Date,
+        end: {
+          type: Date,
+          optional: true,
+        },
+      },
+      optional: true,
+    },
+  },
+  behaviors: {
+    timestamp: {
+      hasCreatedField: true,
+      createdFieldName: 'createdAt',
+      hasUpdatedField: true,
+      updatedFieldName: 'updatedAt',
+    },
+    author: true,
+  },
+});
 ```
 
 # Post Model
