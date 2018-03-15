@@ -13,3 +13,9 @@
 - Issue [#122](https://github.com/lern-edu/lern/issues/122)
 - **Solution**:
   - Update IP config on google cloud console
+
+## Login does nothing
+### When I login fb or g+, new window appears but don't do nothing
+- Issue [#130](https://github.com/lern-edu/lern/issues/130)
+- **Solution**:
+  - Allow browser open popus
