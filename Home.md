@@ -7,3 +7,5 @@ Welcome to the lern wiki!
 ## [Jornada do usuário](https://github.com/lern-edu/lern/wiki/Jornada-do-usu%C3%A1rio)
 
 ## [FAQ](https://github.com/lern-edu/lern/wiki/FAQ)
+
+## [Agenda de atividades](https://github.com/lern-edu/lern/wiki/Agenda-de-atividades)
